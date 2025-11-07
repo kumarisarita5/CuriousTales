@@ -1,0 +1,23 @@
+﻿# Azure Semantic Kernel and AI Services - Updated for compatibility
+semantic-kernel>=1.3.0
+azure-cognitiveservices-speech==1.34.0
+openai>=1.12.0
+
+# Video Processing - NumPy 1.x compatible
+moviepy==1.0.3
+pillow==10.1.0
+opencv-python==4.8.1.78
+numpy<2.0.0
+
+# YouTube API - Updated versions
+google-auth>=2.25.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.110.0
+
+# Utilities
+python-dotenv==1.0.0
+requests>=2.31.0
+
+# Pydantic 2.x for compatibility with semantic-kernel 1.3+
+pydantic>=2.0.0,<3.0.0
